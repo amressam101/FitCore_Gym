@@ -1,0 +1,551 @@
+body {
+    margin: 0;
+}
+
+*{
+    box-sizing: border-box;
+}
+.container {
+    width: 80%;
+    margin: auto;
+}
+.clear-fix {
+    clear: both;
+}
+
+
+/* ==========Global styling======== */
+
+
+/* =========start styling hero=========== */
+
+
+#hero .container .card-hero-content {
+    width: 40%;
+    float: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 30px;
+    margin: 20px 0px 0px 120px;
+    text-align: left;
+}
+#hero .container .card-hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 24px;
+}
+
+#hero .container .card-hero-content p {
+    color: #00000095;
+    line-height: 40px;
+    font-size: 20px;
+    margin-bottom: 32px;
+}
+
+#hero .container .card-hero-content .bt1 {
+    background-color: black;
+    color: white;
+    padding: 16px 32px;
+    margin: 0px 16px 0px 0px;
+    border-radius: 10px;
+}
+#hero .container .card-hero-content .bt2 {
+    background-color: white;
+    color: black;
+    padding: 16px 32px;
+    border: solid #afaeaee4 2px;
+    border-radius: 10px;
+}
+
+#hero .container .card-hero-image {
+    width: 40%;
+    float: left;
+    text-align: center;
+    margin-top: 70px;
+}
+
+#hero .container .card-hero-image img {
+    width: 73%;
+    border-radius: 20px;
+}
+
+/* =======================end styling hero===================== */
+
+
+
+/* =======================start styling why choose FitCore Gym=================== */
+
+
+/* =====================title===================== */
+
+
+#why-choose-us .container .title {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 50px;
+    margin-bottom: 20px;
+}
+#why-choose-us .container .title h2 {
+    font-size: 40px;
+}
+
+#why-choose-us .container .title p {
+    color: #00000093;
+}
+/* ======================card===================== */
+
+#why-choose-us .container .benefit-cards .card .box1 {
+    width: 64px;
+    height: 64px;
+    display: inline-block;
+    text-align: center;
+    margin: 20px;
+    padding: 17px;
+
+}
+
+#why-choose-us .container .benefit-cards .card .box2 {
+    width: 32px;
+    height: 32px;
+    background-color: white;
+}
+.space {
+    color: #000000ac;
+    line-height: 20px;
+
+}
+.color-blue {
+    background-color: rgb(21, 93, 252,1);
+    border-radius: 15px;
+}
+.color-green {
+    background-color: rgb(0, 153, 102,1);
+    border-radius: 15px;
+}
+.color-move {
+    background-color: rgb(152, 16, 250,1);
+    border-radius: 15px;
+}
+.border-box-blue{
+    border-radius: 7px;
+}
+.border-box-move {
+    border-radius: 3px;
+}
+.border-box-green{
+    border-radius: 20px;
+}
+
+.color-card-blue {
+    background-color: #F0F6FF;
+}
+.color-card-green{
+    background-color: #EBFDF5;
+}
+.color-card-move {
+    background-color: #FAF5FF;
+}
+
+#why-choose-us .container .benefit-cards .card {
+    float: left;
+    width: 31%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    padding: 5px;
+    margin: 0px 30px 30px 0px;
+    border-radius: 20px;
+    padding: 32px;
+    
+}
+
+
+/* =========================More Than Gym============= */
+
+#why-choose-us .container .more-benefits .image img {
+    width: 90%;
+    border-radius: 20px;
+}
+
+#why-choose-us .container .more-benefits .image {
+    float: left;
+    width: 50%;
+    margin: 40px 0px 0px 0px;
+}
+
+#why-choose-us .container .more-benefits .content {
+    float: left;
+    width: 40%;
+    margin: 20px 20px 0px 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.font-size {
+    font-size: 30px;
+}
+
+#why-choose-us .container .more-benefits .content .more-benefits-content {
+    border-left: solid black 4px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* =======================end styling why choose FitCore Gym=================== */
+
+
+/* =======================start styling What Our Members Say=================== */
+
+
+#testimonials {
+    background-color: #F9FAFB;
+    margin-top: 150px;
+    padding: 50px;
+}
+
+#testimonials .container .title-testimonials {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#testimonials .container .title-testimonials h2 {
+    font-size: 40px;
+    padding: 50px 0px 5px 0px;
+}
+
+#testimonials .container .title-testimonials p {
+    font-size: 20px;
+    color: #4A5565;
+}
+
+#testimonials .container .reviews .card {
+    width: 32%;
+    float: left;
+    padding: 20px;
+    margin: 40px 15px 80px 0px; 
+    border-radius: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+
+#testimonials .container .reviews .card .card-header .author-image img {
+    width: 20%;
+    float: left;
+    border-radius: 50%;
+    text-align: start;
+    margin: -5px 20px 20px 20px;
+    padding: 10px
+    
+}
+
+#testimonials .container .reviews .card .card-header .author-image .author-info {
+    float: right;
+}
+
+
+#testimonials .container .reviews .card  .card-body p {
+    text-align: left;
+    line-height: 30px;
+    padding: 20px;
+}
+
+#testimonials .container .statistics {
+    width: 100%;
+    padding: 50px;
+    background-color: #F1F5F9;
+    text-align: center;
+    border-radius: 20px;
+    border: #dbdcdd98 2px solid;
+}
+
+
+#testimonials .container .statistics .card-statistics {
+    width: 25%;
+    float: left;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#testimonials .container .statistics .card-statistics h2 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+#testimonials .container .statistics .card-statistics span {
+    color: #000000a3;
+}
+
+/* =======================end styling What Our Members Say=================== */
+
+
+/* ========================start styling Membership Form===================== */
+
+
+#membership-form .container .title-membership {
+    margin-top: 100px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#membership-form .container .title-membership h2 {
+    font-size: 40px;
+    text-align: center;
+}
+
+#membership-form .container .title-membership p {
+    line-height: 30px;
+    font-size: 20px;
+    color: #00000074;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#membership-form form{
+    width: 70%;
+    margin: auto;
+    background-color: #F9FAFB;
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+/* ============first name============ */
+
+#membership-form .first-name {
+    text-align: start;
+    padding: 40px;
+    width: 50%;
+    float: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#membership-form .first-name input {
+    padding: 16px 24px;
+    width: 100%;
+    margin: 20px 0px 24px;
+    border-radius: 10px;
+    border: solid 2px #00000076;
+
+}
+
+/* ============last name============= */
+
+#membership-form .last-name {
+    text-align: start;
+    padding: 40px;
+    width: 50%;
+    float: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#membership-form .last-name input {
+    padding: 16px 24px;
+    width: 100%;
+    margin: 20px 0px 24px;
+    border-radius: 10px;
+    border: solid 2px #00000076;
+}
+
+/* ============= email ================ */
+
+#membership-form .email {
+    text-align: start;
+    padding: 0px 40px 40px 40px;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#membership-form .email input {
+    padding: 16px 24px;
+    width: 100%;
+    margin: 20px 0px 24px;
+    border-radius: 10px;
+    border: solid 2px #00000076;
+}
+
+
+/* =============== Phone ============== */
+
+#membership-form .phone {
+    text-align: start;
+    padding: 0px 40px 40px 40px;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#membership-form .phone input {
+    padding: 16px 24px;
+    width: 100%;
+    margin: 20px 0px 24px;
+    border-radius: 10px;
+    border: solid 2px #00000076;
+}
+
+/* =============== Membership ============  */
+
+#membership-form .membership {
+    text-align: start;
+    padding: 0px 40px 40px 40px;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#membership-form .membership select {
+    padding: 16px 24px;
+    width: 100%;
+    margin: 20px 0px 24px;
+    border-radius: 10px;
+    border: solid 2px #00000076;
+}
+
+/* =============== Fitness-Goals ===========*/
+
+
+#membership-form .fitness-goals {
+    text-align: start;
+    padding: 0px 40px 40px 40px;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#membership-form .fitness-goals input {
+    padding: 40px 50px;
+    width: 100%;
+    margin: 20px 0px 24px;
+    border-radius: 10px;
+    border: solid 2px #00000076;
+}
+
+/* ============== Button =================== */
+
+#membership-form .bt-form {
+    width: 90%;
+    padding: 16px 32px;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    font-size: 20px;
+    border: solid 3px black;
+    margin: 0px 0px 20px;
+}
+
+#membership-form .text-form {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding-bottom: 40px;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.482);
+}
+
+/* ========================end styling Membership Form===================== */
+
+
+
+/* =========================start styling footer=========================== */
+
+#footer {
+    width: 100%;
+    background-color: #101828;
+    color: white;
+    padding: 80px 24px;
+    margin-top: 90px;
+}
+
+
+#footer .content-footer {
+    width: 100%;
+}
+
+/* =================Footer info==================== */
+
+#footer .footer-info {
+    width: 45%;
+    float: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 20px;
+
+}
+
+#footer .footer-info h2 {
+    font-size: 30px;
+}
+
+#footer .footer-info p {
+    line-height: 30px;
+    color: #99A1AF;
+}
+
+#footer .footer-info a {
+    text-decoration: none;
+    color: #99A1AF;
+    margin-right: 20px;
+}
+
+/* ===============Quick links======================== */
+
+#footer .quick-links {
+    width: 25%;
+    float: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: start;
+    padding: 20px;
+}
+
+#footer .quick-links ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#footer .quick-links li {
+    padding-bottom: 25px;
+}
+
+#footer .quick-links ul a {
+    text-decoration: none;
+    color: #99A1AF;
+}
+
+
+/* ================Contact Info================== */
+
+
+#footer .contact-info {
+    width: 25%;
+    float: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 20px;
+}
+
+#footer .contact-info span {
+    color: #99A1AF;
+}
+
+/* ===============copy right========================= */
+
+#footer .copyright .card-copyright {
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+    border-top: solid #364153 1px;
+}
+
+#footer .copyright .card-one {
+    float: left;
+    padding: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#footer .copyright .card-one span {
+    padding: 20px;
+    color:#6A7282;
+}
+
+#footer .copyright .card-two {
+    padding: 20px;
+    float: right;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+
+#footer .copyright .card-two a {
+    text-decoration: none;
+    margin-right: 20px;
+    color: #6A7282;
+}
+
+
+/* =========================end styling footer=========================== */
